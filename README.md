@@ -49,6 +49,7 @@ In this repository you can find Wix developer related resources of many kind;
 - [Check Node.js Version in Velo](https://shoonia.netlify.app/wix-velo-nodejs-version/) - check current Node.js version in Wix's env. Made by **Shoonia**.
 - [Velo Secret Manager Benchmark](https://shoonia.netlify.app/secret-manager-benchmark/) - check how fast secret manager with this benchmark tool. Made by **Shoonia**.
 - [Wix Rich Content Playground](https://ricos.dev/) - Playground for creating custom rich content. Made by **Wix Ricos** [Official Tool]
+- [Wix Blog Export Converter](https://prometheus-maker.github.io/wix-blog-export/) - convert a Wix blog RSS feed (blog-feed.xml) into a WordPress WXR file, Markdown ZIP or CSV in the browser. Made by **Prometheus**.
 
 ### Development Tools
 
@@ -72,7 +73,7 @@ In this repository you can find Wix developer related resources of many kind;
 
 ### Content Creators
 
-[ExWeiv](https://github.com/ExWeiv), [Shoonia](https://github.com/shoonia), [Kentin](mailto:quentin@enhancement.studio), [Wix Wiz](https://www.youtube.com/@thewixwiz), [Codecademy](https://www.codecademy.com/), [Wix Incubator](https://github.com/wix-incubator/), [AmandaM](https://github.com/amandamartin-dev), [Walter Odibi](https://www.youtube.com/@wixideas), [Wix Ricos](https://ricos.dev/), [Gradlon](https://github.com/Gradlon), [loeiks](https://github.com/loeiks)
+[ExWeiv](https://github.com/ExWeiv), [Shoonia](https://github.com/shoonia), [Kentin](mailto:quentin@enhancement.studio), [Wix Wiz](https://www.youtube.com/@thewixwiz), [Codecademy](https://www.codecademy.com/), [Wix Incubator](https://github.com/wix-incubator/), [AmandaM](https://github.com/amandamartin-dev), [Walter Odibi](https://www.youtube.com/@wixideas), [Wix Ricos](https://ricos.dev/), [Gradlon](https://github.com/Gradlon), [loeiks](https://github.com/loeiks), [Prometheus](https://github.com/prometheus-maker)
 
 <br>
 
