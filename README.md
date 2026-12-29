@@ -49,7 +49,7 @@ In this repository you can find Wix developer related resources of many kind;
 - [Check Node.js Version in Velo](https://shoonia.netlify.app/wix-velo-nodejs-version/) - check current Node.js version in Wix's env. Made by **Shoonia**.
 - [Velo Secret Manager Benchmark](https://shoonia.netlify.app/secret-manager-benchmark/) - check how fast secret manager with this benchmark tool. Made by **Shoonia**.
 - [Wix Rich Content Playground](https://ricos.dev/) - Playground for creating custom rich content. Made by **Wix Ricos** [Official Tool]
-- [Wix Blog Export Converter](https://prometheus-maker.github.io/wix-blog-export/) - convert a Wix blog RSS feed (blog-feed.xml) into a WordPress WXR file, Markdown ZIP or CSV in the browser. Made by **Prometheus**. Content creator: [Prometheus](https://github.com/prometheus-maker).
+- [Wix Blog Export Converter](https://prometheus-maker.github.io/wix-blog-export/) - convert a Wix blog RSS feed (blog-feed.xml) into a WordPress WXR file, Markdown ZIP or CSV in the browser. Made by **Prometheus**.
 
 ### Development Tools
 
